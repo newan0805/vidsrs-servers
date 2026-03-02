@@ -1,0 +1,2 @@
+# vidsrs-servers
+vidsrs servers
